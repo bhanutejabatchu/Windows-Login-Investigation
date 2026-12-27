@@ -1,5 +1,3 @@
-# Windows-Login-Investigation
-
 # Windows Login Investigation
 
 A hands-on SOC portfolio project focused on investigating Windows authentication activity and identifying suspicious login behavior using Windows Security Event Logs.
