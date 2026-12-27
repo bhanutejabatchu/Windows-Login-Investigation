@@ -35,6 +35,10 @@ A hands-on SOC portfolio project focused on investigating Windows authentication
 5. Correlate related events.
 6. Document findings and remediation recommendations.
 
+## Investigation and Evidence
+
+Prioritize Event ID 4625 for failed authentication, then correlate nearby successful logons (4624), explicit credential use (4648), and source context. A single failure is not evidence of brute force; establish repetition, account scope, and time window before escalating. Record event timestamps, account names, source information, and supporting log excerpts in the incident report.
+
 ## MITRE ATT&CK
 
 - **T1110 – Brute Force:** Investigation of repeated authentication failures.
